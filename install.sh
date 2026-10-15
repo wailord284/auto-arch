@@ -321,7 +321,7 @@ clear
 
 ###GRUB/SECURITY OPTIONS###
 #Ask if user wants to enable some options that can increase performance in some situations
-grubPerformanceOptions="mitigations=off transparent_hugepage=always quiet"
+grubPerformanceOptions="transparent_hugepage=always quiet"
 dialog --title "Performance Options" \
 	--defaultno \
 	--backtitle "$dialogBacktitle" \
@@ -1118,7 +1118,7 @@ if [ "$enableGrubPerformanceOptions" = "y" ]; then
 	grubCmdlineLinuxOptions="$grubPerformanceOptions $grubCmdlineLinuxOptions"
 fi
 #Add any additional options for grub
-grubCmdlineLinuxOptions="$grubCmdlineLinuxOptions nowatchdog"
+grubCmdlineLinuxOptions="$grubCmdlineLinuxOptions lockdown=integrity nowatchdog"
 
 
 ###GRUB CONFIG###
