@@ -1033,9 +1033,7 @@ server oregon.time.system76.com nts iburst offline
 server virginia.time.system76.com nts iburst offline
 
 #Misc time correction options
-maxupdateskew 100
 minsources 1
-maxdrift 100
 makestep 1.0 3
 
 #RTC Sync - Set UTC time
